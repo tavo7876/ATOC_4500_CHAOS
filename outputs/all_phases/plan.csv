@@ -1,0 +1,61 @@
+phase,event,lead_days,init_date,weekday,grib_file,exists
+El Nino,2016-01-28,7,2016-01-21,Thursday,DATA\s2s_20160121.grib,True
+El Nino,2016-01-28,14,2016-01-14,Thursday,DATA\s2s_20160114.grib,True
+El Nino,2016-01-28,21,2016-01-07,Thursday,DATA\s2s_20160107.grib,True
+El Nino,2016-01-28,28,2015-12-31,Thursday,DATA\s2s_20151231.grib,True
+El Nino,2019-02-28,7,2019-02-21,Thursday,DATA\s2s_20190221.grib,True
+El Nino,2019-02-28,14,2019-02-14,Thursday,DATA\s2s_20190214.grib,True
+El Nino,2019-02-28,21,2019-02-07,Thursday,DATA\s2s_20190207.grib,True
+El Nino,2019-02-28,28,2019-01-31,Thursday,DATA\s2s_20190131.grib,True
+El Nino,2020-02-03,7,2020-01-27,Monday,DATA\s2s_20200127.grib,True
+El Nino,2020-02-03,14,2020-01-20,Monday,DATA\s2s_20200120.grib,True
+El Nino,2020-02-03,21,2020-01-13,Monday,DATA\s2s_20200113.grib,True
+El Nino,2020-02-03,28,2020-01-06,Monday,DATA\s2s_20200106.grib,True
+El Nino,2024-01-11,7,2024-01-04,Thursday,DATA\s2s_20240104.grib,True
+El Nino,2024-01-11,14,2023-12-28,Thursday,DATA\s2s_20231228.grib,True
+El Nino,2024-01-11,21,2023-12-21,Thursday,DATA\s2s_20231221.grib,True
+El Nino,2024-01-11,28,2023-12-14,Thursday,DATA\s2s_20231214.grib,True
+El Nino,2024-02-26,7,2024-02-19,Monday,DATA\s2s_20240219.grib,True
+El Nino,2024-02-26,14,2024-02-12,Monday,DATA\s2s_20240212.grib,True
+El Nino,2024-02-26,21,2024-02-05,Monday,DATA\s2s_20240205.grib,True
+El Nino,2024-02-26,28,2024-01-29,Monday,DATA\s2s_20240129.grib,True
+La Nina,2017-12-18,7,2017-12-11,Monday,DATA\s2s_20171211.grib,True
+La Nina,2017-12-18,14,2017-12-04,Monday,DATA\s2s_20171204.grib,True
+La Nina,2017-12-18,21,2017-11-27,Monday,DATA\s2s_20171127.grib,True
+La Nina,2017-12-18,28,2017-11-20,Monday,DATA\s2s_20171120.grib,True
+La Nina,2018-02-08,7,2018-02-01,Thursday,DATA\s2s_20180201.grib,True
+La Nina,2018-02-08,14,2018-01-25,Thursday,DATA\s2s_20180125.grib,True
+La Nina,2018-02-08,21,2018-01-18,Thursday,DATA\s2s_20180118.grib,True
+La Nina,2018-02-08,28,2018-01-11,Thursday,DATA\s2s_20180111.grib,True
+La Nina,2021-12-23,7,2021-12-16,Thursday,DATA\s2s_20211216.grib,True
+La Nina,2021-12-23,14,2021-12-09,Thursday,DATA\s2s_20211209.grib,True
+La Nina,2021-12-23,21,2021-12-02,Thursday,DATA\s2s_20211202.grib,True
+La Nina,2021-12-23,28,2021-11-25,Thursday,DATA\s2s_20211125.grib,True
+La Nina,2022-12-26,7,2022-12-19,Monday,DATA\s2s_20221219.grib,True
+La Nina,2022-12-26,14,2022-12-12,Monday,DATA\s2s_20221212.grib,True
+La Nina,2022-12-26,21,2022-12-05,Monday,DATA\s2s_20221205.grib,True
+La Nina,2022-12-26,28,2022-11-28,Monday,DATA\s2s_20221128.grib,True
+La Nina,2023-03-09,7,2023-03-02,Thursday,DATA\s2s_20230302.grib,True
+La Nina,2023-03-09,14,2023-02-23,Thursday,DATA\s2s_20230223.grib,True
+La Nina,2023-03-09,21,2023-02-16,Thursday,DATA\s2s_20230216.grib,True
+La Nina,2023-03-09,28,2023-02-09,Thursday,DATA\s2s_20230209.grib,True
+Neutral,2016-12-05,7,2016-11-28,Monday,DATA\s2s_20161128.grib,True
+Neutral,2016-12-05,14,2016-11-21,Monday,DATA\s2s_20161121.grib,True
+Neutral,2016-12-05,21,2016-11-14,Monday,DATA\s2s_20161114.grib,True
+Neutral,2016-12-05,28,2016-11-07,Monday,DATA\s2s_20161107.grib,True
+Neutral,2017-01-02,7,2016-12-26,Monday,DATA\s2s_20161226.grib,True
+Neutral,2017-01-02,14,2016-12-19,Monday,DATA\s2s_20161219.grib,True
+Neutral,2017-01-02,21,2016-12-12,Monday,DATA\s2s_20161212.grib,True
+Neutral,2017-01-02,28,2016-12-05,Monday,DATA\s2s_20161205.grib,True
+Neutral,2024-12-26,7,2024-12-19,Thursday,DATA\s2s_20241219.grib,True
+Neutral,2024-12-26,14,2024-12-12,Thursday,DATA\s2s_20241212.grib,True
+Neutral,2024-12-26,21,2024-12-05,Thursday,DATA\s2s_20241205.grib,True
+Neutral,2024-12-26,28,2024-11-28,Thursday,DATA\s2s_20241128.grib,True
+Neutral,2025-02-13,7,2025-02-06,Thursday,DATA\s2s_20250206.grib,True
+Neutral,2025-02-13,14,2025-01-30,Thursday,DATA\s2s_20250130.grib,True
+Neutral,2025-02-13,21,2025-01-23,Thursday,DATA\s2s_20250123.grib,True
+Neutral,2025-02-13,28,2025-01-16,Thursday,DATA\s2s_20250116.grib,True
+Neutral,2025-12-01,7,2025-11-24,Monday,DATA\s2s_20251124.grib,True
+Neutral,2025-12-01,14,2025-11-17,Monday,DATA\s2s_20251117.grib,True
+Neutral,2025-12-01,21,2025-11-10,Monday,DATA\s2s_20251110.grib,True
+Neutral,2025-12-01,28,2025-11-03,Monday,DATA\s2s_20251103.grib,True

@@ -1,0 +1,4 @@
+Neutral  s2s_20190304.grib  init 2019-03-04  lead  7 d  members 50  ens mean 0.495 in
+Neutral  s2s_20190225.grib  init 2019-02-25  lead 14 d  members 50  ens mean 0.497 in
+Neutral  s2s_20190218.grib  init 2019-02-18  lead 21 d  members 50  ens mean 0.408 in
+Neutral  s2s_20190211.grib  init 2019-02-11  lead 28 d  members 50  ens mean 0.437 in

@@ -1,0 +1,4 @@
+El Nino  s2s_20160314.grib  init 2016-03-14  lead  7 d  members 50  ens mean 0.381 in
+El Nino  s2s_20160307.grib  init 2016-03-07  lead 14 d  members 50  ens mean 0.365 in
+El Nino  s2s_20160229.grib  init 2016-02-29  lead 21 d  members 50  ens mean 0.429 in
+El Nino  s2s_20160222.grib  init 2016-02-22  lead 28 d  members 50  ens mean 0.574 in
