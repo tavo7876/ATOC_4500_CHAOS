@@ -75,6 +75,11 @@ def forecast_basin(ds, target_start, target_end, station_lats, station_lons):
     sf_end   = sf_pts.sel(valid_time=target_end)
     sf_diff  = (sf_end - sf_start) / 25.4        # mm SWE -> inches
 
+    # Check BEFORE averaging: .mean() skips NaNs silently, so a station outside the
+    # grid or an empty selection would otherwise vanish without any error.
+    assert sf_diff.size > 0, "empty forecast selection"
+    assert not bool(sf_diff.isnull().any()), "NaN in forecast at station points"
+
     return sf_diff.mean(dim="station")
 
 
@@ -86,7 +91,12 @@ def observed_gain(snotel, target_start, target_end,element = 'WTEQ'):
     obs_end = snotel[element].sel(time = target_end)
 
 
-    obs_gain = (obs_end - obs_start).mean(dim='station')    
+    obs_diff = obs_end - obs_start
+    # Same reason as forecast_basin: a missing station must fail, not be skipped,
+    # so the observation uses exactly the same stations as the forecast.
+    assert not bool(obs_diff.isnull().any()), "NaN in SNOTEL data for the target window"
+
+    obs_gain = obs_diff.mean(dim='station')
 
     return obs_gain
 

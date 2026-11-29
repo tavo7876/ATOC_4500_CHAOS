@@ -1,0 +1,13 @@
+phase,winter,lead_days,init_date,weekday,grib_file,exists
+El Nino,2015-16,7,2016-03-14,Monday,DATA\s2s_20160314.grib,True
+El Nino,2015-16,14,2016-03-07,Monday,DATA\s2s_20160307.grib,True
+El Nino,2015-16,21,2016-02-29,Monday,DATA\s2s_20160229.grib,True
+El Nino,2015-16,28,2016-02-22,Monday,DATA\s2s_20160222.grib,True
+La Nina,2020-21,7,2021-03-04,Thursday,DATA\s2s_20210304.grib,True
+La Nina,2020-21,14,2021-02-25,Thursday,DATA\s2s_20210225.grib,True
+La Nina,2020-21,21,2021-02-18,Thursday,DATA\s2s_20210218.grib,True
+La Nina,2020-21,28,2021-02-11,Thursday,DATA\s2s_20210211.grib,True
+Neutral,2018-19,7,2019-03-04,Monday,DATA\s2s_20190304.grib,True
+Neutral,2018-19,14,2019-02-25,Monday,DATA\s2s_20190225.grib,True
+Neutral,2018-19,21,2019-02-18,Monday,DATA\s2s_20190218.grib,True
+Neutral,2018-19,28,2019-02-11,Monday,DATA\s2s_20190211.grib,True
