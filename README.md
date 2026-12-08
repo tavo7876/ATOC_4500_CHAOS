@@ -1,4 +1,5 @@
 # This Repository is for ATOC 4500 Chaos Class Final Project. 
+Group project by Tate Voeller, Madison Mcchesney, Morgan Jay FLud
 
 
 ### enso_leads.ipynb holds the code for plotting lead time vs skill(RMSE) 
